@@ -1,0 +1,17 @@
+{
+  "name": "api-test-server",
+  "version": "1.0.0",
+  "description": "Test server for Quiltt, Pave, and Payarc APIs",
+  "main": "api-test-server.js",
+  "scripts": {
+    "start": "node api-test-server.js",
+    "dev": "nodemon api-test-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
